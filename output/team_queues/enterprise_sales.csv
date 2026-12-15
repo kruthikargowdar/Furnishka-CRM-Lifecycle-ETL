@@ -1,0 +1,12 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,lifecycle_stage,assigned_team,priority,classification_reason
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,650,Retail,India,Referral,Qualified,2026-07-03,k.dsouza,37,Opportunity,Enterprise Sales,Medium,Lead has an active sales opportunity.
+L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,1200,Financial Services,Germany,Outbound,Qualified,2026-10-17,,30,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,9855554813,Nova Logistics 61,1200,Education,United States,Referral,Qualified,2026-10-13,k.dsouza,37,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,,Nova Works 94,1200,Healthcare,United States,Paid Search,Qualified,2026-07-28,k.dsouza,27,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,+919822799546,Bright Works 89,3000,Manufacturing,United Kingdom,Website,Qualified,2026-10-13,m.chen,32,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,,Cedar Finance 12,3000,Financial Services,India,Referral,Qualified,2026-10-14,a.rao,36,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,+919859469782,Blue Logistics 73,650,Education,Germany,Outbound,Qualified,2026-08-17,s.ali,34,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,,Orbit Systems 21,650,Healthcare,United Kingdom,Webinar,Qualified,2026-07-25,,29,SQL,Enterprise Sales,Medium,Lead status is Qualified.
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,6325551606,Nova Works 63,1200,Healthcare,India,Referral,Qualified,2026-03-19,m.chen,35,Opportunity,Enterprise Sales,Medium,Lead has an active sales opportunity.
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,2105558682,Summit Finance 75,650,Education,United Kingdom,Partner,Qualified,2026-08-14,,32,Opportunity,Enterprise Sales,Medium,Lead has an active sales opportunity.
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,7975551067,Nova Mobility 85,3000,Software,United States,Outbound,Qualified,2026-06-02,,26,Opportunity,Enterprise Sales,High,Lead has an active sales opportunity. Active opportunity is in Negotiation.
